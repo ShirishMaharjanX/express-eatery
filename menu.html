@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - The Express Eatery</title>
+    <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+<body>
+<!-- Enhanced Navigation with Branding -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+<div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <div class="logo-wrap d-flex align-items-center justify-content-center me-3">
+          <img src="logo.jpeg" alt="Express Eatery logo" class="logo-img">
+        </div>
+        <div class="brand-text d-none d-sm-block">
+          <div class="brand-name">The Express Eatery</div>
+          <div class="brand-tagline">Cafe • Dine • Unwind</div>
+        </div>
+      </a>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link text-uppercase fw-semibold px-3" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-uppercase fw-semibold px-3" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link text-uppercase fw-semibold px-3" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link text-uppercase fw-semibold px-3" href="bar.html">Bar</a></li>
+          <li class="nav-item"><a class="nav-link text-uppercase fw-semibold px-3" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link text-uppercase fw-semibold px-3" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+</div>
+</nav>
+
+    <section class="menu-hero">
+        <h1>Our Food Menu</h1>
+        <p>Delicious meals made with care</p>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="menu-navigation">
+        <div class="menu-nav-container">
+            <button class="menu-nav-btn active" data-category="all">All Items</button>
+            <button class="menu-nav-btn" data-category="veg">Vegetarian</button>
+            <button class="menu-nav-btn" data-category="nonveg">Non-Vegetarian</button>
+            <button class="menu-nav-btn" data-category="appetizers">Appetizers</button>
+            <button class="menu-nav-btn" data-category="momo">Momos</button>
+        </div>
+    </section>
+
+    <!-- Vegetarian Main Dishes -->
+    <section class="detailed-menu-section" data-category="veg">
+        <h2 class="section-title">Vegetarian Delights</h2>
+        <div class="detailed-menu-grid">
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍜 Veg Noodles</h4>
+                    <span class="price">Rs. 200</span>
+                </div>
+                <p>Stir-fried noodles with fresh vegetables</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍚 Veg Fried Rice</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Aromatic fried rice with mixed vegetables</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍛 Nepali Khana Set</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Traditional Nepali meal with dal, bhat, and tarkari</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🧈 Paneer Tikka</h4>
+                    <span class="price">Rs. 400</span>
+                </div>
+                <p>Grilled cottage cheese with authentic spices</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🥔 Mustang Aloo</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Spicy Mustang-style potato dish</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🥪 Veg Sandwich</h4>
+                    <span class="price">Rs. 175</span>
+                </div>
+                <p>Fresh vegetable sandwich</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🥪 Cheese Sandwich</h4>
+                    <span class="price">Rs. 200</span>
+                </div>
+                <p>Grilled cheese sandwich</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍔 Veg Burger</h4>
+                    <span class="price">Rs. 175</span>
+                </div>
+                <p>Delicious vegetarian burger</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🌯 Veg Wrap</h4>
+                    <span class="price">Rs. 200</span>
+                </div>
+                <p>Fresh vegetables wrapped in soft tortilla</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🌯 Paneer Wrap</h4>
+                    <span class="price">Rs. 275</span>
+                </div>
+                <p>Cottage cheese wrap with special sauce</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Non-Vegetarian Main Dishes -->
+    <section class="detailed-menu-section" data-category="nonveg">
+        <h2 class="section-title">Non-Vegetarian Favorites</h2>
+        <div class="detailed-menu-grid">
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍜 Chicken Noodles</h4>
+                    <span class="price">Rs. 225</span>
+                </div>
+                <p>Savory noodles with tender chicken pieces</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍚 Chicken Fried Rice</h4>
+                    <span class="price">Rs. 275</span>
+                </div>
+                <p>Fried rice with juicy chicken chunks</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍛 Chicken Nepali Khaja Set</h4>
+                    <span class="price">Rs. 300</span>
+                </div>
+                <p>Traditional Nepali set with chicken</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🥪 Chicken Sandwich</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Grilled chicken sandwich with fresh veggies</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍔 Chicken Burger</h4>
+                    <span class="price">Rs. 300</span>
+                </div>
+                <p>Juicy chicken burger with special sauce</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🌯 Chicken Wrap</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Chicken wrap with fresh ingredients</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍜 Chicken Thukpa</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Hearty Tibetan-style chicken noodle soup</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍜 Chicken Keema Noodles</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Noodles with spiced minced chicken</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Momos Section -->
+    <section class="detailed-menu-section" data-category="momo">
+        <h2 class="section-title">Momos - Our Specialty</h2>
+        <div class="momo-section">
+            <div class="momo-category">
+                <h3>🥟 Chicken Momo</h3>
+                <div class="momo-variants">
+                    <div class="momo-item">
+                        <span>Steam</span>
+                        <span class="price">Rs. 190</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Fry</span>
+                        <span class="price">Rs. 210</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Kothey</span>
+                        <span class="price">Rs. 225</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Jhol</span>
+                        <span class="price">Rs. 235</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Chilly</span>
+                        <span class="price">Rs. 250</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Sandheko</span>
+                        <span class="price">Rs. 255</span>
+                    </div>
+                </div>
+            </div>
+            <div class="momo-category">
+                <h3>🥟 Veg Momo</h3>
+                <div class="momo-variants">
+                    <div class="momo-item">
+                        <span>Steam</span>
+                        <span class="price">Rs. 130</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Fry</span>
+                        <span class="price">Rs. 150</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Kothey</span>
+                        <span class="price">Rs. 150</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Jhol</span>
+                        <span class="price">Rs. 165</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Chilly</span>
+                        <span class="price">Rs. 175</span>
+                    </div>
+                    <div class="momo-item">
+                        <span>Sandheko</span>
+                        <span class="price">Rs. 165</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Non-Veg Bar Snacks -->
+    <section class="detailed-menu-section" data-category="nonveg appetizers">
+        <h2 class="section-title">Non-Veg Bar Snacks</h2>
+        <div class="detailed-menu-grid">
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍗 Chicken Sekuwa</h4>
+                    <span class="price">Rs. 300</span>
+                </div>
+                <p>Grilled marinated chicken skewers</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍗 Singapore Chicken</h4>
+                    <span class="price">Rs. 400</span>
+                </div>
+                <p>Crispy chicken with Singapore-style sauce</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍗 Chicken Sandheko</h4>
+                    <span class="price">Rs. 275</span>
+                </div>
+                <p>Spiced chicken tossed with herbs</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🐟 Fish Fry</h4>
+                    <span class="price">Rs. 300</span>
+                </div>
+                <p>Crispy fried fish with spices</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍗 Chicken Wings</h4>
+                    <span class="price">Rs. 450</span>
+                </div>
+                <p>Spicy chicken wings</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🐉 Dragon Chicken</h4>
+                    <span class="price">Rs. 500</span>
+                </div>
+                <p>Indo-Chinese style chicken</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍗 Chicken Choila</h4>
+                    <span class="price">Rs. 350</span>
+                </div>
+                <p>Traditional Newari grilled chicken</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Veg Appetizers -->
+    <section class="detailed-menu-section" data-category="veg appetizers">
+        <h2 class="section-title">Vegetarian Appetizers</h2>
+        <div class="detailed-menu-grid">
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🥬 Hara Bhara Kabab</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Green vegetable patties</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🧅 Onion Rings</h4>
+                    <span class="price">Rs. 225</span>
+                </div>
+                <p>Crispy fried onion rings</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🌮 Nachos</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Tortilla chips with cheese and salsa</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🌽 Crispy Corn</h4>
+                    <span class="price">Rs. 200</span>
+                </div>
+                <p>Crunchy corn kernels with spices</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🥜 Peanuts Sandheko</h4>
+                    <span class="price">Rs. 175</span>
+                </div>
+                <p>Spiced roasted peanuts</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍜 Wai Wai Sandheko</h4>
+                    <span class="price">Rs. 100</span>
+                </div>
+                <p>Nepali instant noodle salad</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🫓 Masala Papad</h4>
+                    <span class="price">Rs. 220</span>
+                </div>
+                <p>Crispy papad topped with spicy mix</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🌶️ Jalapeno Poppers</h4>
+                    <span class="price">Rs. 175</span>
+                </div>
+                <p>Stuffed jalapenos, fried to perfection</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍄 Mushroom Choila</h4>
+                    <span class="price">Rs. 210</span>
+                </div>
+                <p>Newari-style spiced mushrooms</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🥗 Veg Choila</h4>
+                    <span class="price">Rs. 195</span>
+                </div>
+                <p>Mixed vegetable choila</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🥦 Veg Tempura</h4>
+                    <span class="price">Rs. 250</span>
+                </div>
+                <p>Japanese-style battered vegetables</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🍄 Mushroom Stick</h4>
+                    <span class="price">Rs. 50</span>
+                </div>
+                <p>Crispy mushroom sticks</p>
+            </div>
+            <div class="detailed-menu-item">
+                <div class="menu-item-header">
+                    <h4>🥔 Potato Stick</h4>
+                    <span class="price">Rs. 50</span>
+                </div>
+                <p>Crispy potato sticks</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <img src="logo.jpeg" alt="The Express Eatery" class="footer-logo">
+        <h3>The Express Eatery</h3>
+        <p style="margin: 20px 0;">Your morning coffee, your study spot, your evening hangout.</p>
+        <p>📍 Gyaneshwor Marg, Kathmandu 44600 | 📞 9805689082 | 📧 expresseaterycafe@gmail.com</p>
+        <p style="margin-top: 20px; opacity: 0.7;">© 2025 The Express Eatery. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
